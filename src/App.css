@@ -1,0 +1,17 @@
+@import "tailwindcss";
+.fundo{
+     background-color: #f3f3f3; 
+  background-image: radial-gradient(#bfbfbf 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+.alta {
+  border-bottom: 4px solid #dc3545; 
+}
+
+.media {
+  border-bottom: 4px solid #ffc107;
+}
+
+.baixa {
+  border-bottom: 4px solid #198754; 
+}
